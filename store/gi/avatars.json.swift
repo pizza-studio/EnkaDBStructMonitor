@@ -161,7 +161,9 @@ struct AvatarsJSON: Codable {
     let the10000137: The10000
     let the10000140: The10000
     let the10000143: The10000
+    let the10000147: The10000
     let the10000148: The10000
+    let the10000149: The10000
     let the10000150: The10000
 
     enum CodingKeys: String, CodingKey {
@@ -319,7 +321,9 @@ struct AvatarsJSON: Codable {
         case the10000137 = "10000137"
         case the10000140 = "10000140"
         case the10000143 = "10000143"
+        case the10000147 = "10000147"
         case the10000148 = "10000148"
+        case the10000149 = "10000149"
         case the10000150 = "10000150"
     }
 }
@@ -497,7 +501,9 @@ extension AvatarsJSON {
         the10000137: The10000? = nil,
         the10000140: The10000? = nil,
         the10000143: The10000? = nil,
+        the10000147: The10000? = nil,
         the10000148: The10000? = nil,
+        the10000149: The10000? = nil,
         the10000150: The10000? = nil
     ) -> AvatarsJSON {
         return AvatarsJSON(
@@ -655,7 +661,9 @@ extension AvatarsJSON {
             the10000137: the10000137 ?? self.the10000137,
             the10000140: the10000140 ?? self.the10000140,
             the10000143: the10000143 ?? self.the10000143,
+            the10000147: the10000147 ?? self.the10000147,
             the10000148: the10000148 ?? self.the10000148,
+            the10000149: the10000149 ?? self.the10000149,
             the10000150: the10000150 ?? self.the10000150
         )
     }
