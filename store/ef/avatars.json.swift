@@ -255,6 +255,10 @@ struct AttributeNodes: Codable {
     let chr0040_Sweetpie3: Chr0006_Wolfgd1_Class?
     let chr0040_Sweetpie5: Chr0006_Wolfgd1_Class?
     let chr0040_Sweetpie7: Chr0006_Wolfgd1_Class?
+    let chr0039_Mimino1: Chr0006_Wolfgd1_Class?
+    let chr0039_Mimino3: Chr0006_Wolfgd1_Class?
+    let chr0039_Mimino5: Chr0006_Wolfgd1_Class?
+    let chr0039_Mimino7: Chr0006_Wolfgd1_Class?
 
     enum CodingKeys: String, CodingKey {
         case chr0007_Ikut1 = "chr_0007_ikut_1"
@@ -405,6 +409,10 @@ struct AttributeNodes: Codable {
         case chr0040_Sweetpie3 = "chr_0040_sweetpie_3"
         case chr0040_Sweetpie5 = "chr_0040_sweetpie_5"
         case chr0040_Sweetpie7 = "chr_0040_sweetpie_7"
+        case chr0039_Mimino1 = "chr_0039_mimino_1"
+        case chr0039_Mimino3 = "chr_0039_mimino_3"
+        case chr0039_Mimino5 = "chr_0039_mimino_5"
+        case chr0039_Mimino7 = "chr_0039_mimino_7"
     }
 }
 
@@ -574,7 +582,11 @@ extension AttributeNodes {
         chr0040_Sweetpie1: Chr0006_Wolfgd1_Class?? = nil,
         chr0040_Sweetpie3: Chr0006_Wolfgd1_Class?? = nil,
         chr0040_Sweetpie5: Chr0006_Wolfgd1_Class?? = nil,
-        chr0040_Sweetpie7: Chr0006_Wolfgd1_Class?? = nil
+        chr0040_Sweetpie7: Chr0006_Wolfgd1_Class?? = nil,
+        chr0039_Mimino1: Chr0006_Wolfgd1_Class?? = nil,
+        chr0039_Mimino3: Chr0006_Wolfgd1_Class?? = nil,
+        chr0039_Mimino5: Chr0006_Wolfgd1_Class?? = nil,
+        chr0039_Mimino7: Chr0006_Wolfgd1_Class?? = nil
     ) -> AttributeNodes {
         return AttributeNodes(
             chr0007_Ikut1: chr0007_Ikut1 ?? self.chr0007_Ikut1,
@@ -724,7 +736,11 @@ extension AttributeNodes {
             chr0040_Sweetpie1: chr0040_Sweetpie1 ?? self.chr0040_Sweetpie1,
             chr0040_Sweetpie3: chr0040_Sweetpie3 ?? self.chr0040_Sweetpie3,
             chr0040_Sweetpie5: chr0040_Sweetpie5 ?? self.chr0040_Sweetpie5,
-            chr0040_Sweetpie7: chr0040_Sweetpie7 ?? self.chr0040_Sweetpie7
+            chr0040_Sweetpie7: chr0040_Sweetpie7 ?? self.chr0040_Sweetpie7,
+            chr0039_Mimino1: chr0039_Mimino1 ?? self.chr0039_Mimino1,
+            chr0039_Mimino3: chr0039_Mimino3 ?? self.chr0039_Mimino3,
+            chr0039_Mimino5: chr0039_Mimino5 ?? self.chr0039_Mimino5,
+            chr0039_Mimino7: chr0039_Mimino7 ?? self.chr0039_Mimino7
         )
     }
 
