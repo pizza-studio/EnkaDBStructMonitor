@@ -163,9 +163,9 @@ extension AttrModifier {
 
 enum Formula: String, Codable {
     case baseAddition = "BaseAddition"
+    case baseMultiplier = "BaseMultiplier"
     case baseFinalAddition = "BaseFinalAddition"
     case baseFinalMultiplier = "BaseFinalMultiplier"
-    case baseMultiplier = "BaseMultiplier"
 }
 
 // MARK: - Suit

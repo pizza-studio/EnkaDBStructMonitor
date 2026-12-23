@@ -154,13 +154,13 @@ extension Colors {
 }
 
 enum ProfessionType: String, Codable {
+    case stun = "Stun"
+    case defense = "Defense"
+    case attack = "Attack"
+    case rupture = "Rupture"
+    case support = "Support"
     case anomaly = "Anomaly"
     case armorer = "Armorer"
-    case attack = "Attack"
-    case defense = "Defense"
-    case rupture = "Rupture"
-    case stun = "Stun"
-    case support = "Support"
 }
 
 // MARK: - Skin

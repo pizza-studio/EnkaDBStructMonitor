@@ -118,13 +118,13 @@ extension Stat {
 }
 
 enum ProfessionType: String, Codable {
-    case anomaly = "Anomaly"
-    case armorer = "Armorer"
     case attack = "Attack"
+    case support = "Support"
+    case stun = "Stun"
+    case anomaly = "Anomaly"
     case defense = "Defense"
     case rupture = "Rupture"
-    case stun = "Stun"
-    case support = "Support"
+    case armorer = "Armorer"
 }
 
 typealias WeaponsJSON = [String: WeaponsJSONValue]

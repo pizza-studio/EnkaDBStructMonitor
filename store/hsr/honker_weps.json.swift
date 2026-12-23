@@ -62,14 +62,14 @@ extension HonkerWepsJSONValue {
 }
 
 enum AvatarBaseType: String, Codable {
+    case rogue = "Rogue"
+    case priest = "Priest"
+    case warrior = "Warrior"
     case knight = "Knight"
+    case warlock = "Warlock"
+    case shaman = "Shaman"
     case mage = "Mage"
     case memory = "Memory"
-    case priest = "Priest"
-    case rogue = "Rogue"
-    case shaman = "Shaman"
-    case warlock = "Warlock"
-    case warrior = "Warrior"
 }
 
 // MARK: - EquipmentName

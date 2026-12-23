@@ -81,12 +81,12 @@ enum LevelTemplateID: String, Codable {
     case weaponUpgradeCurve3Star1 = "weapon_upgrade_curve_3star_1"
     case weaponUpgradeCurve4Star1 = "weapon_upgrade_curve_4star_1"
     case weaponUpgradeCurve5Star1 = "weapon_upgrade_curve_5star_1"
-    case weaponUpgradeCurve6Star098 = "weapon_upgrade_curve_6star_0.98"
-    case weaponUpgradeCurve6Star099 = "weapon_upgrade_curve_6star_0.99"
     case weaponUpgradeCurve6Star1 = "weapon_upgrade_curve_6star_1"
+    case weaponUpgradeCurve6Star099 = "weapon_upgrade_curve_6star_0.99"
+    case weaponUpgradeCurve6Star103 = "weapon_upgrade_curve_6star_1.03"
+    case weaponUpgradeCurve6Star098 = "weapon_upgrade_curve_6star_0.98"
     case weaponUpgradeCurve6Star101 = "weapon_upgrade_curve_6star_1.01"
     case weaponUpgradeCurve6Star102 = "weapon_upgrade_curve_6star_1.02"
-    case weaponUpgradeCurve6Star103 = "weapon_upgrade_curve_6star_1.03"
 }
 
 enum TalentTemplateID: String, Codable {
@@ -95,11 +95,11 @@ enum TalentTemplateID: String, Codable {
 }
 
 enum WeaponType: String, Codable {
-    case claymores = "Claymores"
-    case lance = "Lance"
     case pistol = "Pistol"
-    case sword = "Sword"
     case wand = "Wand"
+    case sword = "Sword"
+    case lance = "Lance"
+    case claymores = "Claymores"
 }
 
 typealias WeaponsJSON = [String: WeaponsJSONValue]

@@ -63,9 +63,9 @@ extension MedalsJSONValue {
 
 enum PrefixIcon: String, Codable {
     case empty = ""
-    case uiZzzCrown03PNG = "/ui/zzz/Crown03.png"
-    case uiZzzCrownPNG = "/ui/zzz/Crown.png"
     case uiZzzIconStrongMarkPNG = "/ui/zzz/IconStrongMark.png"
+    case uiZzzCrownPNG = "/ui/zzz/Crown.png"
+    case uiZzzCrown03PNG = "/ui/zzz/Crown03.png"
 }
 
 typealias MedalsJSON = [String: MedalsJSONValue]

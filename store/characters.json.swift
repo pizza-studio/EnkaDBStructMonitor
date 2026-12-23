@@ -10383,6 +10383,12 @@ extension The10000116_Class {
 
 // MARK: - The10000117
 struct The10000117: Codable {
+    private enum K: String, CodingKey { case unused }
+    init(from decoder: Decoder) throws {
+        _ = try decoder.container(keyedBy: K.self)
+    }
+    init() {
+    }
 }
 
 // MARK: The10000117 convenience initializers and mutators
