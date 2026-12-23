@@ -58,16 +58,16 @@ extension AffixesJSONValue {
 }
 
 enum PropType: String, Codable {
-    case fightPropAttack = "FIGHT_PROP_ATTACK"
-    case fightPropAttackPercent = "FIGHT_PROP_ATTACK_PERCENT"
-    case fightPropChargeEfficiency = "FIGHT_PROP_CHARGE_EFFICIENCY"
-    case fightPropCritical = "FIGHT_PROP_CRITICAL"
-    case fightPropCriticalHurt = "FIGHT_PROP_CRITICAL_HURT"
-    case fightPropDefense = "FIGHT_PROP_DEFENSE"
-    case fightPropDefensePercent = "FIGHT_PROP_DEFENSE_PERCENT"
-    case fightPropElementMastery = "FIGHT_PROP_ELEMENT_MASTERY"
     case fightPropHP = "FIGHT_PROP_HP"
     case fightPropHPPercent = "FIGHT_PROP_HP_PERCENT"
+    case fightPropAttack = "FIGHT_PROP_ATTACK"
+    case fightPropAttackPercent = "FIGHT_PROP_ATTACK_PERCENT"
+    case fightPropDefense = "FIGHT_PROP_DEFENSE"
+    case fightPropDefensePercent = "FIGHT_PROP_DEFENSE_PERCENT"
+    case fightPropCritical = "FIGHT_PROP_CRITICAL"
+    case fightPropCriticalHurt = "FIGHT_PROP_CRITICAL_HURT"
+    case fightPropChargeEfficiency = "FIGHT_PROP_CHARGE_EFFICIENCY"
+    case fightPropElementMastery = "FIGHT_PROP_ELEMENT_MASTERY"
 }
 
 typealias AffixesJSON = [String: AffixesJSONValue]

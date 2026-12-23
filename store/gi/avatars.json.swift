@@ -1955,6 +1955,12 @@ extension The10000 {
 
 // MARK: - The10000020_Costumes
 struct The10000020_Costumes: Codable {
+    private enum K: String, CodingKey { case unused }
+    init(from decoder: Decoder) throws {
+        _ = try decoder.container(keyedBy: K.self)
+    }
+    init() {
+    }
 }
 
 // MARK: The10000020_Costumes convenience initializers and mutators

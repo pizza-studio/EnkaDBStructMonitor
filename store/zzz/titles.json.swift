@@ -151,20 +151,20 @@ extension Title {
 
 enum ColorA: String, Codable {
     case e6E9Ea = "e6e9ea"
-    case f58661 = "f58661"
-    case fab700 = "fab700"
-    case ffffff = "ffffff"
     case the00Cefb = "00cefb"
+    case fab700 = "fab700"
+    case f58661 = "f58661"
     case the9Bf00B = "9bf00b"
+    case ffffff = "ffffff"
 }
 
 enum ColorB: String, Codable {
-    case fe357B = "fe357b"
-    case fe6300 = "fe6300"
-    case ffffff = "ffffff"
-    case the0263E5 = "0263e5"
-    case the107C10 = "107c10"
     case the8Ea3AE = "8ea3ae"
+    case the0263E5 = "0263e5"
+    case fe6300 = "fe6300"
+    case fe357B = "fe357b"
+    case the107C10 = "107c10"
+    case ffffff = "ffffff"
 }
 
 // MARK: - Helper functions for creating encoders and decoders

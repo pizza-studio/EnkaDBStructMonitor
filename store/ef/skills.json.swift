@@ -102,11 +102,11 @@ extension PropMap {
 }
 
 enum Formula: String, Codable {
-    case addition = "Addition"
     case baseAddition = "BaseAddition"
-    case baseFinalAddition = "BaseFinalAddition"
-    case baseFinalMultiplier = "BaseFinalMultiplier"
     case baseMultiplier = "BaseMultiplier"
+    case baseFinalMultiplier = "BaseFinalMultiplier"
+    case baseFinalAddition = "BaseFinalAddition"
+    case addition = "Addition"
 }
 
 typealias SkillsJSON = [String: SkillsJSONValue]

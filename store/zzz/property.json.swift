@@ -54,11 +54,11 @@ extension PropertyJSONValue {
 }
 
 enum Format: String, Codable {
-    case empty = ""
-    case fluffy00 = "{0:0.##}"
+    case the00 = "{0:0}"
     case format00 = "{0:0.#%}"
     case purple00 = "{0:0.#}"
-    case the00 = "{0:0}"
+    case empty = ""
+    case fluffy00 = "{0:0.##}"
 }
 
 typealias PropertyJSON = [String: PropertyJSONValue]

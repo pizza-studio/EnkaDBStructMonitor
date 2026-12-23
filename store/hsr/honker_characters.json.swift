@@ -87,13 +87,13 @@ extension HonkerCharactersJSONValue {
 
 enum AvatarBaseType: String, Codable {
     case knight = "Knight"
-    case mage = "Mage"
-    case memory = "Memory"
-    case priest = "Priest"
     case rogue = "Rogue"
-    case shaman = "Shaman"
+    case mage = "Mage"
     case warlock = "Warlock"
     case warrior = "Warrior"
+    case shaman = "Shaman"
+    case priest = "Priest"
+    case memory = "Memory"
 }
 
 // MARK: - AvatarName
@@ -141,13 +141,13 @@ extension AvatarName {
 }
 
 enum Element: String, Codable {
-    case fire = "Fire"
     case ice = "Ice"
-    case imaginary = "Imaginary"
-    case physical = "Physical"
-    case quantum = "Quantum"
-    case thunder = "Thunder"
     case wind = "Wind"
+    case fire = "Fire"
+    case imaginary = "Imaginary"
+    case thunder = "Thunder"
+    case quantum = "Quantum"
+    case physical = "Physical"
 }
 
 typealias HonkerCharactersJSON = [String: HonkerCharactersJSONValue]

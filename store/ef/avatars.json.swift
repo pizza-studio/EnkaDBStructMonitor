@@ -978,11 +978,11 @@ extension BaseAttribute {
 }
 
 enum Element: String, Codable {
-    case cryst = "Cryst"
+    case pulse = "Pulse"
     case fire = "Fire"
+    case cryst = "Cryst"
     case natural = "Natural"
     case physical = "Physical"
-    case pulse = "Pulse"
 }
 
 // MARK: - NodeSkillMap
@@ -1143,12 +1143,12 @@ enum Formula: String, Codable {
 }
 
 enum Profession: String, Codable {
-    case assault = "ASSAULT"
-    case caster = "CASTER"
-    case defender = "DEFENDER"
-    case professionGUARD = "GUARD"
-    case supporter = "SUPPORTER"
     case vanguard = "VANGUARD"
+    case defender = "DEFENDER"
+    case supporter = "SUPPORTER"
+    case caster = "CASTER"
+    case assault = "ASSAULT"
+    case professionGUARD = "GUARD"
 }
 
 // MARK: - SkillInfoMap
@@ -1200,11 +1200,11 @@ extension SkillInfoMap {
 }
 
 enum WeaponType: String, Codable {
+    case sword = "Sword"
     case claymores = "Claymores"
+    case wand = "Wand"
     case lance = "Lance"
     case pistol = "Pistol"
-    case sword = "Sword"
-    case wand = "Wand"
 }
 
 typealias AvatarsJSON = [String: AvatarsJSONValue]

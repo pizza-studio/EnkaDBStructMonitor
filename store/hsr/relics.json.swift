@@ -118,10 +118,10 @@ extension Item {
 }
 
 enum TypeEnum: String, Codable {
+    case head = "HEAD"
+    case hand = "HAND"
     case body = "BODY"
     case foot = "FOOT"
-    case hand = "HAND"
-    case head = "HEAD"
     case neck = "NECK"
     case object = "OBJECT"
 }

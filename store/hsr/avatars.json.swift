@@ -98,15 +98,15 @@ extension AvatarsJSONValue {
 }
 
 enum AvatarBaseType: String, Codable {
-    case elation = "Elation"
     case knight = "Knight"
-    case mage = "Mage"
-    case memory = "Memory"
-    case priest = "Priest"
     case rogue = "Rogue"
-    case shaman = "Shaman"
-    case warlock = "Warlock"
+    case mage = "Mage"
     case warrior = "Warrior"
+    case shaman = "Shaman"
+    case priest = "Priest"
+    case warlock = "Warlock"
+    case memory = "Memory"
+    case elation = "Elation"
 }
 
 // MARK: - AvatarName
@@ -154,13 +154,13 @@ extension AvatarName {
 }
 
 enum Element: String, Codable {
-    case fire = "Fire"
     case ice = "Ice"
-    case imaginary = "Imaginary"
-    case physical = "Physical"
-    case quantum = "Quantum"
-    case thunder = "Thunder"
     case wind = "Wind"
+    case fire = "Fire"
+    case thunder = "Thunder"
+    case quantum = "Quantum"
+    case physical = "Physical"
+    case imaginary = "Imaginary"
 }
 
 // MARK: - Promotion

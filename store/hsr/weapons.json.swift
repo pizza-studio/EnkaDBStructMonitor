@@ -70,15 +70,15 @@ extension WeaponsJSONValue {
 }
 
 enum AvatarBaseType: String, Codable {
-    case elation = "Elation"
-    case knight = "Knight"
-    case mage = "Mage"
-    case memory = "Memory"
-    case priest = "Priest"
     case rogue = "Rogue"
-    case shaman = "Shaman"
-    case warlock = "Warlock"
+    case priest = "Priest"
     case warrior = "Warrior"
+    case warlock = "Warlock"
+    case shaman = "Shaman"
+    case mage = "Mage"
+    case knight = "Knight"
+    case memory = "Memory"
+    case elation = "Elation"
 }
 
 // MARK: - EquipmentName
